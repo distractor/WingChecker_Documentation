@@ -5,6 +5,11 @@
 :material-plus-circle: - Added feature.<br>
 :material-pencil: - Fixed feature.
 
+### v1.0.1.62 <small><small>07.12.2026</small></small>
+
+!!! quote "Release notes"
+    :material-plus-circle: Support for 6 line levels added.
+
 ### v1.0.1.61 <small><small>22.10.2026</small></small>
 
 !!! quote "Release notes"
